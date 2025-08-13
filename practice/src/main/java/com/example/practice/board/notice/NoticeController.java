@@ -1,0 +1,11 @@
+package com.example.practice.board.notice;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+
+@Controller
+public class NoticeController {
+
+	@Autowired
+	NoticeService noticeService;
+}
